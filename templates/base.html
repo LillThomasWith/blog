@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title> {{title}}</title>
+</head>
+<body>
+    <header>
+        <h1> Мой блог </h1>
+        <nav>
+            <a href="/">На главную</a>
+            <a href="/blog/1">Игры</a>
+            <a href="/blog/2">Обо мне</a>
+            <a href="/blog/3">.</a>
+        </nav>
+    </header>
+    <main>
+        {% block text %}
+        {% endblock %}
+    </main>
+    <footer>
+        <p> Защищено @psuna_s</p>
+        <a href="/">На главную</a>
+    </footer>
+</body>
+</html>
